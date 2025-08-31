@@ -1,6 +1,7 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
-
+import { Skia } from '@shopify/react-native-skia';
+console.log({Skia: !!Skia});
 export default function App() {
   return (
     <View style={styles.container}>
